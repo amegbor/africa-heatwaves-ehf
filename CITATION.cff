@@ -7,8 +7,8 @@ authors:
     given-names: Prince Michael
     affiliation: "Department of Global and Environmental Health, School of Global Public Health, New York University"
     orcid: "https://orcid.org/0000-0001-7701-2585"
-version: "1.0.0"
-date-released: "2026-11-12"
+version: "1.0.1"
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/amegbor/africa-heatwaves-ehf"
 references:

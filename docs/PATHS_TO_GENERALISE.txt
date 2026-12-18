@@ -1,0 +1,52 @@
+./04_sensitivity_evaluation/02_early_period_diagnostics.R:5:#   setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./04_sensitivity_evaluation/02_early_period_diagnostics.R:19:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'),
+./04_sensitivity_evaluation/03_summer_vs_calendar.R:13:ROOT   <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./04_sensitivity_evaluation/job_station_evaluation.sh:5:#   sbatch --account=YOUR_SLURM_ACCOUNT job_station_evaluation.sh --min-baseline 0.70 --out /scratch/pma311/Heatwave_SSA/Analysis_Africa_v3/validation_ghcn_relaxed
+./04_sensitivity_evaluation/job_station_evaluation.sh:12:#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_val_ghcn_%j.out
+./04_sensitivity_evaluation/job_station_evaluation.sh:13:#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_val_ghcn_%j.err
+./04_sensitivity_evaluation/job_station_evaluation.sh:15:ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
+./04_sensitivity_evaluation/05_manuscript_checks.R:5:#   setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./04_sensitivity_evaluation/05_manuscript_checks.R:19:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'),
+./04_sensitivity_evaluation/01_temperature_screen.R:11:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'), 'New_Figures_Code'))
+./04_sensitivity_evaluation/04_station_evaluation_ghcn.py:41:ROOT = Path('/scratch/pma311/Heatwave_SSA')
+./02_ehf/02_merge_ehf.py:10:  python 02_merge_ehf.py --out /scratch/pma311/Heatwave_SSA/EHF_v3_output
+./02_ehf/02_merge_ehf.py:19:DEFAULT_ROOT = '/scratch/pma311/Heatwave_SSA'
+./02_ehf/submit_ehf_jobs.sh:5:ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
+./02_ehf/job_ehf_sample.sh:8:#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_sample_%j.out
+./02_ehf/job_ehf_sample.sh:9:#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_sample_%j.err
+./02_ehf/job_ehf_sample.sh:11:ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
+./02_ehf/job_ehf_rows.sh:12:#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_%A_%a.out
+./02_ehf/job_ehf_rows.sh:13:#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_%A_%a.err
+./02_ehf/job_ehf_rows.sh:23:ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
+./02_ehf/job_ehf_merge.sh:8:#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_merge_%j.out
+./02_ehf/job_ehf_merge.sh:9:#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_merge_%j.err
+./02_ehf/job_ehf_merge.sh:11:ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
+./02_ehf/01_compute_ehf.py:22:DEFAULT_ROOT = '/scratch/pma311/Heatwave_SSA'
+./00_shared/01_config_helpers.R:2:ROOT <- Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA')
+./00_shared/00_set_paths.R:22:    message('HEATWAVE_PROJECT is not set: scripts will use their default project root (/scratch/pma311/Heatwave_SSA).')
+./00_shared/02_figure_theme.R:20:ROOT     <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./01_inputs/04_prepare_africa_domain.R:2:script_dir <- Sys.getenv('EHF_TREND_SCRIPTS',file.path(Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA'),'Africa_corrected_trends_v2'))
+./01_inputs/02_download_worldpop.R:6:# source('/scratch/pma311/Heatwave_SSA/Heatwave_Africa_scripts/01_download_worldpop.R')
+./01_inputs/02_download_worldpop.R:14:  ROOT <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./01_inputs/05_prepare_spatial_layers_legacy.R:1:# Updated for /scratch/pma311/Heatwave_SSA and categorical 0.1-degree GeoTIFFs.
+./01_inputs/05_prepare_spatial_layers_legacy.R:6: ROOT <- Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA')
+./01_inputs/03_complete_africa_worldpop.R:3:  project <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./06_tables_assembly/01_collect_outputs.R:4:#   setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./06_tables_assembly/01_collect_outputs.R:9:  root <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./06_tables_assembly/03_methods_signoff.py:8:DEFAULT = Path("/scratch/pma311/Heatwave_SSA/Analysis_Africa_v3")
+./06_tables_assembly/02_assemble_manuscript_items.R:7:#   setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./06_tables_assembly/02_assemble_manuscript_items.R:29:  root    <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./05_figures/01_hazard_figures.R:14:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'),
+./05_figures/05_figure_S8_both_runs.R:5:# Writes to /scratch/pma311/Heatwave_SSA/Analysis_Africa_v3/manuscript_figures/nature_climate_change/:
+./05_figures/05_figure_S8_both_runs.R:10:  root <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./05_figures/04_figure_S8.R:9:# Run: setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./05_figures/04_figure_S8.R:14:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'), 'New_Figures_Code'))
+./05_figures/02_zone_exposure_figures.R:17:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'),
+./05_figures/03_figure_S7.R:14:#   setwd('/scratch/pma311/Heatwave_SSA/New_Figures_Code/')
+./05_figures/03_figure_S7.R:21:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'), 'New_Figures_Code'))
+./03_main_analysis/06_exposure_decomposition.R:18:    file.path(Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA'),
+./03_main_analysis/02_gridcell_trends.R:2:script_dir<-Sys.getenv('EHF_TREND_SCRIPTS',file.path(Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA'),'Africa_corrected_trends_v2'))
+./03_main_analysis/03_zone_country_summaries.R:1:script_dir<-Sys.getenv('EHF_TREND_SCRIPTS',file.path(Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA'),'Africa_corrected_trends_v2'))
+./03_main_analysis/04_population_exposure.R:8:  project <- Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA')
+./03_main_analysis/01_setup_analysis.R:12:  root <- Sys.getenv('HEATWAVE_PROJECT', '/scratch/pma311/Heatwave_SSA')
+./03_main_analysis/05_exposure_results.R:5:  root <- Sys.getenv('HEATWAVE_PROJECT','/scratch/pma311/Heatwave_SSA')

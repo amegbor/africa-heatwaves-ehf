@@ -1,0 +1,27 @@
+# Data and outputs are not part of this repository
+*.nc
+*.nc4
+*.tif
+*.tiff
+*.gpkg
+*.rds
+*.csv.gz
+*.zip
+*.tar.gz
+Analysis_*/
+EHF_*_output/
+Data/
+Logs/
+# Environments and editor files
+ehf_v2_env/
+renv/library/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+# Small inputs that are tracked
+!inputs/*.csv
+# Standalone Torch copies of the Fig. 2 code (Fig. 2 is drawn by 05_figures/01_hazard_figures.R)
+05_figures/Fig2_*.R

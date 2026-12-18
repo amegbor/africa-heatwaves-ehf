@@ -1,0 +1,40 @@
+== 06_inventory_download_worldpop.R (copied: /scratch/pma311/Heatwave_SSA/Africa_population_exposure/06_inventory_download_worldpop.R)
+   cf404ee731b03143  2026-10-22 19:55  /scratch/pma311/Heatwave_SSA/Africa_population_exposure/06_inventory_download_worldpop.R
+   cf404ee731b03143  2026-10-14 10:01  /scratch/pma311/Heatwave_SSA/Heatwave_SSA_scripts/06_inventory_download_worldpop.R
+== 16_config_helpers.R (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/16_config_helpers.R)
+   4cc24e3306533059  2026-10-22 12:32  /scratch/pma311/Heatwave_SSA/Africa_corrected_trends_v2/16_config_helpers.R
+   ddd3eee209cc6f12  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/16_config_helpers.R
+== 18_gridcell_trends.R (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/18_gridcell_trends.R)
+   fd09dd7e0c61ddd9  2026-10-22 14:33  /scratch/pma311/Heatwave_SSA/Africa_corrected_trends_v2/18_gridcell_trends.R
+   691edf01e89db8cb  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/18_gridcell_trends.R
+== 19_climate_country_summaries.R (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/19_climate_country_summaries.R)
+   fd159a0819404774  2026-10-22 14:38  /scratch/pma311/Heatwave_SSA/Africa_corrected_trends_v2/19_climate_country_summaries.R
+   c404ad90c7a74d66  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/19_climate_country_summaries.R
+== 25_population_heatwave_exposure.R (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/25_population_heatwave_exposure.R)
+   155872c49ad25e1a  2026-10-22 22:02  /scratch/pma311/Heatwave_SSA/Africa_population_exposure/25_population_heatwave_exposure.R
+   c120b999a2959d4f  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/25_population_heatwave_exposure.R
+== 26_final_exposure_results.R (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/26_final_exposure_results.R)
+   2e0d3c3d05f09970  2026-10-22 22:02  /scratch/pma311/Heatwave_SSA/Africa_population_exposure/26_final_exposure_results.R
+   49f4782dc9f46ee7  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/26_final_exposure_results.R
+== 40_package_release_v3.py (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/40_package_release_v3.py)
+   a378db675bc80cda  2026-10-29 08:37  /scratch/pma311/Heatwave_SSA/New_Figures_Code/40_package_release_v3.py
+   a378db675bc80cda  2026-10-24 12:08  /scratch/pma311/Heatwave_SSA/New_Figures_Code/EHF_release_v3_lossless/40_package_release_v3.py
+== 00_submit_release_v3.sh (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/00_submit_release_v3.sh)
+   e6eed0bb57fdd01a  2026-10-29 08:37  /scratch/pma311/Heatwave_SSA/New_Figures_Code/00_submit_release_v3.sh
+   e6eed0bb57fdd01a  2026-10-24 12:08  /scratch/pma311/Heatwave_SSA/New_Figures_Code/EHF_release_v3_lossless/00_submit_release_v3.sh
+== run_release_v3_static.sh (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_static.sh)
+   3e60a45309feae04  2026-10-24 12:08  /scratch/pma311/Heatwave_SSA/New_Figures_Code/EHF_release_v3_lossless/run_release_v3_static.sh
+   3e60a45309feae04  2026-10-29 08:37  /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_static.sh
+== run_release_v3_daily.sh (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_daily.sh)
+   5feac1be9dc870d5  2026-10-24 12:08  /scratch/pma311/Heatwave_SSA/New_Figures_Code/EHF_release_v3_lossless/run_release_v3_daily.sh
+   5feac1be9dc870d5  2026-10-29 08:37  /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_daily.sh
+== run_release_v3_finalize.sh (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_finalize.sh)
+   abecf3fa80d4ee71  2026-10-24 12:08  /scratch/pma311/Heatwave_SSA/New_Figures_Code/EHF_release_v3_lossless/run_release_v3_finalize.sh
+   abecf3fa80d4ee71  2026-10-29 08:37  /scratch/pma311/Heatwave_SSA/New_Figures_Code/run_release_v3_finalize.sh
+== README_v3.md (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/README_v3.md)
+   a50bb7a87879d142  2026-10-24 08:53  /scratch/pma311/Heatwave_SSA/Analysis_Africa_v3/manuscript_inputs/project_notes/New_Figures_Code/README_v3.md
+   a50bb7a87879d142  2026-10-23 13:35  /scratch/pma311/Heatwave_SSA/New_Figures_Code/README_v3.md
+== README_figures.md (copied: /scratch/pma311/Heatwave_SSA/New_Figures_Code/README_figures.md)
+   c06cc94f2cc00119  2026-10-23 11:55  /scratch/pma311/Heatwave_SSA/Analysis_Africa_corrected_v2/manuscript_inputs/project_notes/New_Figures_Code/README_figures.md
+   c06cc94f2cc00119  2026-10-24 08:53  /scratch/pma311/Heatwave_SSA/Analysis_Africa_v3/manuscript_inputs/project_notes/New_Figures_Code/README_figures.md
+   c06cc94f2cc00119  2026-10-23 11:33  /scratch/pma311/Heatwave_SSA/New_Figures_Code/README_figures.md

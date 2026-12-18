@@ -1,0 +1,5 @@
+certifi==2026.10.19
+cftime==1.6.6.1
+netCDF4==1.7.5
+numpy==2.5.4
+packaging==26.3

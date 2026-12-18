@@ -10,7 +10,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-11-12"
 license: MIT
-# repository-code: "https://github.com/<user>/<repository>"   # add once the repository exists
+repository-code: "https://github.com/amegbor/africa-heatwaves-ehf"
 references:
   - type: dataset
     title: "Daily Excess Heat Factor heatwaves for Africa at 0.1 degree resolution, 1960-2024"

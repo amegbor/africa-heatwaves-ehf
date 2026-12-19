@@ -167,7 +167,7 @@
     'Global1 and Global2 are separate series. Urbanisation uses only Global2 with matching-year L1 maps.',
     'Urban codes are retained as supplied; NA means no available classification. No bilinear interpolation of classes.',
     'Koppen codes 1-30 follow spatial/Koppen_legend.csv; NA is unclassified. Fixed maps reported separately.',
-    'Pregnancies are not analysed: the archived multi-year releases require extraction and explicit year identification.',
+    'Age-sex and pregnancy exposure are analysed separately in 07_demographic_exposure/ (Supplementary Figs S9-S12, Tables S15-S17).',
     'No population estimates are extrapolated back to 1961.'),file.path(out,'METHODS.txt'))
   writeLines(capture.output(sessionInfo()),file.path(out,'sessionInfo.txt'))
   message('25 complete: ',out)

@@ -2,15 +2,15 @@
 # Step 2 of the GHCN-Daily validation (step 1, "fetch", needs internet: run it on a login node).
 #   sbatch --account=YOUR_SLURM_ACCOUNT job_station_evaluation.sh
 #   Options pass through, e.g. a relaxed sensitivity run in its own folder:
-#   sbatch --account=YOUR_SLURM_ACCOUNT job_station_evaluation.sh --min-baseline 0.70 --out /scratch/pma311/Heatwave_SSA/Analysis_Africa_v3/validation_ghcn_relaxed
+#   sbatch --account=YOUR_SLURM_ACCOUNT job_station_evaluation.sh --min-baseline 0.70 --out <analysis>/validation_ghcn_relaxed
 #SBATCH --job-name=ehf_val_ghcn
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=8G
 #SBATCH --time=06:00:00
-#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_val_ghcn_%j.out
-#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_val_ghcn_%j.err
+#SBATCH --output=ehf_val_ghcn_%j.out
+#SBATCH --error=ehf_val_ghcn_%j.err
 set -euo pipefail
 ROOT=${HEATWAVE_PROJECT:-/scratch/pma311/Heatwave_SSA}   # project root holding data and outputs
 REPO=${HEATWAVE_CODE:-$ROOT/africa-heatwaves-ehf}      # checkout of this repository

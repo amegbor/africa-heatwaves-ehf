@@ -9,14 +9,14 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=8G
 #SBATCH --time=24:00:00
-#SBATCH --output=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_%A_%a.out
-#SBATCH --error=/scratch/pma311/Heatwave_SSA/Logs/ehf_v3_%A_%a.err
+#SBATCH --output=ehf_v3_%A_%a.out
+#SBATCH --error=ehf_v3_%A_%a.err
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 ##SBATCH --partition=YOUR_PARTITION   # uncomment only if your cluster needs a partition
 
 set -euo pipefail
-# 'logs' must exist BEFORE sbatch (SLURM opens the log file before this script runs):
-#   mkdir -p <log folder named in the #SBATCH lines above>
+# Logs are written to the folder you submit from. #SBATCH lines cannot read environment variables;
+# submit_ehf_jobs.sh passes --output/--error to send logs to $HEATWAVE_PROJECT/Logs instead.
 # module load python/3.11            # <- edit for your cluster
 # source /path/to/venv/bin/activate   # needs numpy>=1.22 and netCDF4
 

@@ -1,16 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it together with the related article and dataset."
-title: "Analysis code for: Heatwave change across Africa's climatic zones, 1971-2023"
+title: "Analysis code for: Heatwave days have increased sevenfold across Africa since the 1970s, fastest in the humid tropics"
 type: software
 authors:
   - family-names: Amegbor
     given-names: Prince Michael
     affiliation: "Department of Global and Environmental Health, School of Global Public Health, New York University"
     orcid: "https://orcid.org/0000-0001-7701-2585"
-version: "1.0.1"
+version: "1.1.0"
 date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/amegbor/africa-heatwaves-ehf"
+doi: "10.5281/zenodo.25399253"   # Zenodo concept DOI (all versions)
 references:
   - type: dataset
     title: "Daily Excess Heat Factor heatwaves for Africa at 0.1 degree resolution, 1960-2024"

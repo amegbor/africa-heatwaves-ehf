@@ -1,0 +1,30 @@
+WorldPop demographic extension — validation record
+Date: 2 December 2026
+
+Environment used here: R 4.5.0; terra 1.8.29; ncdf4 1.23; actual R code executed.
+
+Synthetic integration test: PASS
+- R syntax parsed for every delivered R script.
+- Exact UN-adjusted age filename selection; non-UA variant rejected.
+- Native lon/lat/time ordering and source pixel-centre assignment.
+- Source = supported-domain + outside-domain counts.
+- Missing heat excluded; valid no-event HWF zero preserved.
+- Consistent country scope across all requested years; incomplete country excluded explicitly.
+- Age-group membership and female-only 15–49 group.
+- All-age population benchmark and zero-discrepancy reconciliation.
+- Pregnancy person_days deliberately missing; weighted indicator calculated separately.
+- Four TIFF figures generated; source tables written.
+- Cached restart reproduced identical results.
+- Missing available download stopped analysis and removed run-complete marker.
+
+Live-source checks: PASS
+- Ghana Global2 age-sex API: 40 female/male bands selected for 2015; correct UA filenames.
+- Ghana Global2 total-population API: matching UA variant and DOI confirmed.
+- Pregnancy 2020 directory: exact direct-country GeoTIFF link identified.
+- 9 actual Ghana 2015 age-sex GeoTIFFs downloaded and pixel-scanned successfully.
+- Actual Ghana 2020 pregnancy GeoTIFF downloaded and pixel-scanned successfully.
+- Three existing age-sex files retained and validated on resume.
+- Slurm wrapper passed bash syntax check.
+
+Limits
+Full continental data processing and Slurm submission have not been run here. No continent-wide age-sex reconciliation result or substantive exposure result is asserted. An optional full-Ghana-year download test was stopped after the live sample; it is not counted as a full-year validation. Full-country agreement is checked automatically by stage 52 on Torch. WorldPop originals and the HPC heatwave inputs were not modified.
